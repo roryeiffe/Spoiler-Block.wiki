@@ -14,3 +14,12 @@ npm run build
 - Navigate to the repostory directory, and load the build folder. 
 - Optional: pin the extension for quicker access by clicking on the extension icon on the top right of chrome and finding "Spoiler Block". 
 - Test it out by clicking on the Spoiler Block extension. A pop-up should appear.
+
+To test:
+```
+npm start
+```
+And go to browser. The contents of the extension can be accessed by going to localhost:3000. When you are ready to test it out in the pop-up window, run
+```
+npm run build
+```
