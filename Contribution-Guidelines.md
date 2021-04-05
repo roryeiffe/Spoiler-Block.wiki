@@ -16,3 +16,11 @@ To make a contribution to Spoiler-Block:
 your extra branch(es).
 
 Thank you for contributing!
+
+For contributors:
+
+- Create a branch with your feature as the title.
+- Implement the feature. 
+- Push your code to your branch.
+- Make a pull request to the main branch.
+- Ask someone in your group (UI/backend) to review and approve the merge request. 
